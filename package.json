@@ -18,7 +18,7 @@
     "migrate:remote": "wrangler d1 migrations apply standing --remote"
   },
   "dependencies": {
-    "hono": "4.13.16"
+    "hono": "4.13.26"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "1.5.0",
